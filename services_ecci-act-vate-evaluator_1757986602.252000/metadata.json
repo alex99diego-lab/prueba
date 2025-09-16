@@ -1,0 +1,5 @@
+{
+  "name": "ECCI Actívate Evaluator",
+  "description": "A web application for judges to evaluate participants in the ECCI Actívate pedagogical innovation contest. The app allows judges to log in, view participant videos, score them based on a detailed rubric, and view evaluation metrics. All data is synchronized with a Google Sheet.",
+  "requestFramePermissions": []
+}
